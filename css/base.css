@@ -1,1 +1,51 @@
+:where(*,*::before,*::after){
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border-style: solid;
+    border-width: 0;
+    border-radius: 0;
+    min-width: 0;
+}
 
+:where(body){
+    line-height: 1;
+}
+
+:where(h1,h2,h3,h4,h5,h6){
+    font-size: inherit;
+    font-width: inherit;
+}
+
+:where(a){
+    text-decoration: none;
+    color: inherit;
+}
+
+:where(img,picture,video,canvas,svg){
+    display: block;
+    max-width: 100%;
+}
+
+:where(input,button,textarea,select){
+    font: inherit;
+    color: inherit;
+}
+
+:where(button,input){
+    background: none;
+    cursor: pointer;
+}
+
+:where(ul,ol){
+    list-style: none;
+}
+
+:where(table){
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+:where(textarea){
+    resize: vertical;
+}
