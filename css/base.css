@@ -32,7 +32,7 @@
     color: inherit;
 }
 
-:where(button,input){
+:where(button,input, select){
     background: none;
     cursor: pointer;
 }
